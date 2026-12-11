@@ -1,5 +1,5 @@
 name: santosh
-on: workflow_dispatch
+on: push
 jobs:
   main:
    runs-on: ubuntu-latest
