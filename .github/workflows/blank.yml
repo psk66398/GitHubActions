@@ -6,3 +6,9 @@ jobs:
    steps:
      - name: 
        run: echo "new job"
+  prod:
+   runs-on: ubuntu-latest
+   steps:
+     - name:
+       run: echo "new prod"
+  
