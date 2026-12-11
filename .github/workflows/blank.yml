@@ -1,5 +1,8 @@
 name: santosh
-on: push
+on:
+  push:
+    branches:
+      - main
 jobs:
   main:
    runs-on: ubuntu-latest
